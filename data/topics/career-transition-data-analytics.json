@@ -1,0 +1,106 @@
+{
+  "id": "career-transition-data-analytics",
+  "title": "Career Transition: Breaking Into Data Analytics",
+  "description": "A comprehensive guide for professionals looking to transition into data analytics careers, covering essential skills, tools, and strategies for success in this growing field.",
+  "category": "Career Development",
+  "subcategory": "Technology Careers",
+  "learning_objectives": [
+    {
+      "id": "obj_1",
+      "description": "Understand the data analytics landscape and career opportunities",
+      "level": "understand"
+    },
+    {
+      "id": "obj_2",
+      "description": "Identify core technical skills required for data analytics roles",
+      "level": "understand"
+    },
+    {
+      "id": "obj_3",
+      "description": "Develop a learning roadmap for acquiring data analytics competencies",
+      "level": "create"
+    },
+    {
+      "id": "obj_4",
+      "description": "Build a portfolio demonstrating data analytics capabilities",
+      "level": "apply"
+    },
+    {
+      "id": "obj_5",
+      "description": "Navigate the job search process for data analytics positions",
+      "level": "apply"
+    }
+  ],
+  "modules": [
+    {
+      "id": "mod_1",
+      "title": "The Data Analytics Landscape",
+      "content": "Data analytics has emerged as one of the most sought-after career paths of the 21st century. Organizations across every industry are recognizing the value of data-driven decision making, creating unprecedented demand for skilled analysts. The field encompasses several specializations including Business Analytics, Marketing Analytics, Financial Analytics, Healthcare Analytics, and Operations Analytics. Career outlook statistics show consistent growth with 25% projected job growth through 2030, median salary of $82,000, and over 300,000 open positions in the United States alone.",
+      "key_concepts": ["career specializations", "job market outlook", "industry demand"],
+      "duration_minutes": 45
+    },
+    {
+      "id": "mod_2",
+      "title": "Core Technical Skills",
+      "content": "Success in data analytics requires a combination of technical competencies. Essential skills include Spreadsheet Proficiency with Excel/Google Sheets including advanced formulas and pivot tables, SQL for database querying, Python or R for analysis with libraries like pandas and tidyverse, Data Visualization Tools such as Tableau and Power BI, and Statistical Fundamentals including descriptive and inferential statistics. The recommended learning order is spreadsheets and SQL first, then Python/R, then visualization tools, with statistics learned in parallel.",
+      "key_concepts": ["SQL", "Python", "data visualization", "statistics", "Excel"],
+      "duration_minutes": 60
+    },
+    {
+      "id": "mod_3",
+      "title": "Building Your Learning Roadmap",
+      "content": "A structured approach to learning accelerates the transition to data analytics. Most successful career changers follow a 6-12 month intensive learning path. Phase 1 covers Foundations including Excel and SQL fundamentals. Phase 2 introduces Programming Basics with Python. Phase 3 focuses on Applied Analysis with real datasets. Phase 4 develops Visualization and Communication skills. Phase 5 involves Integration and Portfolio building. Time investment varies with full-time learners completing in 6 months while those learning alongside work typically need 12-18 months.",
+      "key_concepts": ["learning path", "skill progression", "resource selection", "time management"],
+      "duration_minutes": 55
+    },
+    {
+      "id": "mod_4",
+      "title": "Building Your Portfolio",
+      "content": "A strong portfolio demonstrates practical skills and differentiates you from candidates with only coursework credentials. Key components include a clean GitHub Profile with well-documented repositories, 3-5 high-quality projects showing range, a Portfolio Website with project summaries, and Writing About Your Work through blog posts. Project types should include Data Cleaning, Exploratory Analysis, Dashboard/Visualization, Predictive Model, and Domain-Specific projects. Common mistakes to avoid include using only tutorial datasets, code without explanation, and incomplete projects.",
+      "key_concepts": ["GitHub", "project selection", "portfolio website", "documentation"],
+      "duration_minutes": 50
+    },
+    {
+      "id": "mod_5",
+      "title": "Navigating the Job Search",
+      "content": "The job search for data analytics positions requires strategic preparation and persistent effort. Resume optimization includes formatting for ATS systems and highlighting transferable skills with quantified achievements. Interview preparation covers Technical Interviews with SQL queries and Python challenges, Behavioral Interviews using the STAR method, and Take-Home Assignments. Job search channels include LinkedIn, company career pages, networking, recruiters, and job boards. Salary negotiation should consider market research and total compensation.",
+      "key_concepts": ["resume optimization", "technical interviews", "networking", "salary negotiation"],
+      "duration_minutes": 55
+    }
+  ],
+  "assessments": [
+    {
+      "id": "asmt_1",
+      "question": "What is typically considered the most essential technical skill for entry-level data analysts?",
+      "answer": "SQL (Structured Query Language)",
+      "explanation": "SQL is used in virtually every data analytics role to query databases and is often the primary screening criterion."
+    },
+    {
+      "id": "asmt_2",
+      "question": "How many high-quality portfolio projects are recommended?",
+      "answer": "3-5 projects",
+      "explanation": "Quality over quantity - a few well-documented, diverse projects demonstrate skills better than many incomplete ones."
+    },
+    {
+      "id": "asmt_3",
+      "question": "What is the typical timeline for career changers learning analytics part-time?",
+      "answer": "12-18 months",
+      "explanation": "Those learning alongside full-time work need more time than intensive full-time learners who can complete in 6 months."
+    }
+  ],
+  "technical_terms": {
+    "SQL": "S-Q-L or sequel (Structured Query Language)",
+    "ETL": "E-T-L (Extract, Transform, Load)",
+    "EDA": "E-D-A (Exploratory Data Analysis)",
+    "ATS": "A-T-S (Applicant Tracking System)",
+    "pandas": "PAN-duhz (Python library)",
+    "Tableau": "tab-LOH",
+    "API": "A-P-I (Application Programming Interface)",
+    "CPM": "C-P-M (Cost Per Mille/Thousand)"
+  },
+  "prerequisites": [],
+  "difficulty_level": "beginner",
+  "estimated_duration_hours": 6.0,
+  "target_audience": "Professionals seeking to transition into data analytics careers from other fields, particularly those with some analytical or business background.",
+  "version": "1.0"
+}

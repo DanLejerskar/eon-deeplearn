@@ -1,0 +1,51 @@
+# EON DeepLearn Dependencies
+# Python 3.10+ required
+
+# Core
+python-dotenv>=1.0.0
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+
+# API Clients
+anthropic>=0.18.0
+openai>=1.12.0
+google-api-python-client>=2.118.0
+google-auth-oauthlib>=1.2.0
+
+# Task Queue
+celery[redis]>=5.3.0
+redis>=5.0.0
+flower>=2.0.0  # Celery monitoring
+
+# Voice Synthesis (Coqui TTS)
+TTS>=0.22.0
+torch>=2.1.0
+torchaudio>=2.1.0
+
+# Audio Processing
+pydub>=0.25.1
+librosa>=0.10.1
+soundfile>=0.12.1
+pyloudnorm>=0.1.1
+
+# Image Generation & Processing
+Pillow>=10.2.0
+requests>=2.31.0
+
+# Video Processing
+ffmpeg-python>=0.2.0
+
+# Utilities
+tqdm>=4.66.0
+loguru>=0.7.2
+tenacity>=8.2.0  # Retry logic
+httpx>=0.26.0
+
+# Development
+pytest>=8.0.0
+pytest-asyncio>=0.23.0
+black>=24.1.0
+ruff>=0.2.0
+
+# GPU Cloud SDK (optional)
+runpod>=1.5.0
